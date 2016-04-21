@@ -36,4 +36,4 @@ A the end of analyse, you must find html files in ${YANNKINS_HOME}/www. Open ind
 If this process completes succefully, you may want to put the task `/usr/local/bin/analyse.sh` in a crontab to execute it automatically.
 
 ## Licence
-Yannkins is free software under GPL v3 licence. Read the file [[LICENCE|LICENCE]] for more informations.
+Yannkins is free software under GPL v3 licence. Read the file [[LICENSE|LICENSE]] for more informations.
